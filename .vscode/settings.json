@@ -1,0 +1,7 @@
+{
+    "chat.mcp.serverSampling": {
+        "AIAgentProject/.vscode/mcp.json: github": {
+            "allowedModels": []
+        }
+    }
+}
